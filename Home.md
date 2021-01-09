@@ -9,7 +9,7 @@ The behaviour of the program can be controlled using a [[configuration file|conf
 # Usage
 Usually the program should be run via _cron_.
 ## Linux based on Debian
-The following entry is automatically added to run the script at 3 a.m. in the night and to pass the xml via a socket to the [tvheadend](https://tvheadend.org/) server
+The following entry is automatically added to run the script at 3 a.m. and to pass the xml via a socket to the [tvheadend](https://tvheadend.org/) server
 _00 3 * * * root /usr/bin/tv_grab_at_a1 -U /home/hts/.hts/tvheadend/epggrab/xmltv.sock_
 ## Other linux operating systems
 You need to manually add a line to the crontab configuration file
