@@ -23,3 +23,9 @@ For each channel an entry is automatically created by the program, in case it is
 ## [EPG]
 
 ## [Logging]
+
+# Location
+## Linux based Debian
+The configuration file is located at _/etc/tv_grab_at_a1.conf_
+## Other linux operation systems
+If you place the configuration file at a different location, you have tell that location by using the _-c_ or _--config_file_ parameter.
