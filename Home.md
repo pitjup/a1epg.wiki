@@ -1,7 +1,10 @@
 # Introduction
 tv_grab_at_a1 is an automatic EPG grabber for [tvheadend](https://tvheadend.org/) server
 # Background
+[[my internal link|internal-ref]]
 tv_grab_at_a1 extracts EPG information an channel icons for the austrian IPTV provider A1 and generates an XML based on XMLTV. This information can be passed to the [tvheadend](https://tvheadend.org/) server using the `xmltv.sock` socket.
+
+The behaviour of the program can be controlled using a configuration file.
 # Usage
 Usually the program should be run via _cron_.
 ## Linux based on Debian
