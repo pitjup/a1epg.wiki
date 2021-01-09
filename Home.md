@@ -14,10 +14,4 @@ You need to manually add a line to the crontab configuration file
 ## Parameters
 The following parameters are supported
 ### -c | --config_file _<config_file>_
-# Configuration
-## Linux based Debian
-The configuration file is _/etc/tv_grab_at_a1.conf_
-## Other linux operation systems
-If you place the configuration file at a different location, you have tell that location by using the _-c_ or _--config_file_ parameter.
-
 
