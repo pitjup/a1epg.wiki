@@ -13,7 +13,5 @@ The following entry is automatically added to run the script at 3 a.m. in the ni
 _00 3 * * * root /usr/bin/tv_grab_at_a1 -U /home/hts/.hts/tvheadend/epggrab/xmltv.sock_
 ## Other linux operating systems
 You need to manually add a line to the crontab configuration file
-## Parameters
-The following parameters are supported
-### -c | --config_file _<config_file>_
+
 
