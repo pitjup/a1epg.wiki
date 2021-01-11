@@ -1,0 +1,12 @@
+# Debian
+In case you use a linux, which uses the Debian package manager, just download the debian [[package]|releases].
+
+# Installation
+To install the package use the following command in a shell
+`sudo dpkg -i a1epg-1.0_all.deb`
+
+Make sure to speciffy correct name of the package, which you just downloaded.
+
+# Remove
+To remove the package use the following command in a shel
+`sudo dpkg -r a1epg`
