@@ -1,10 +1,12 @@
 # 1. Introduction
-a1epg an automatic EPG grabber for [tvheadend](https://tvheadend.org/) server
+a1epg an automatic EPG grabber for [tvheadend](https://tvheadend.org/) server.
 
 # 2. Background
 The python script `tv_grab_at_a1` extracts EPG information an channel icons for the austrian IPTV provider A1 and generates an XML based on XMLTV. This information can be passed to the [tvheadend](https://tvheadend.org/) server using the `xmltv.sock` socket.
 
 To use the `xmltv.sock` socket, it has to be actived within the [tvheadend](https://tvheadend.org/) server.
+
+As there is an tvheadend addon for kodi, this EPG grabber can also be used with kodi or with any distribution, that is based on kodi, like osmc or OpenElec.
 
 The behaviour of the program can be controlled using a [[configuration file|configuration file]].
 # 3. Installation
