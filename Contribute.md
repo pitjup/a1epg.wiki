@@ -6,6 +6,10 @@ To add the files to the local repository use `git commit -m "Comment"`
 
 To push the files to the online repository use `git push https://github.com/pitjup/a1epg main
 
+# Man pages
+In case you want to change the source file for the `man` page, you can use the following command
+`groff -Tascii -man tv_grab_at_a1.1 | more`
+
 # Packages
 ## Debian
 #### Creating the installation package
