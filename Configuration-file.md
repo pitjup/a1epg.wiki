@@ -1,4 +1,4 @@
-# Overview
+# 1. Overview
 The values within the configuration file are checked by the program. In case some parameters are missing or do not have correct values, an error will be written to the _syslog_ and the parameters will be added or corrected with a default value. In case the whole configuration file is missing, it will be created with default values.
 
 The configuration file uses the following sections
@@ -38,8 +38,8 @@ For each channel an entry is automatically created by the program, in case it is
 
 > > 40: Error messages are reported
 
-# Location
-## Linux based on Debian
+# 2. Location
+## 2.1. Linux based on Debian
 The configuration file is located at _/etc/tv_grab_at_a1.conf_
-## Other linux operation systems
+## 2.2 Other linux operation systems
 If you place the configuration file at a different location, you have tell that location by using the _-c_ or _--config_file_ parameter.
