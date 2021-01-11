@@ -8,7 +8,7 @@ To use the `xmltv.sock` socket, it has to be actived within the [tvheadend](http
 
 The behaviour of the program can be controlled using a [[configuration file|configuration file]].
 # 3. Installation
-A debian package can be found under [[releases|releases]]. The [[installation|installation]] page has detailed information.
+A debian package can be found under [releases](https://github.com/pitjup/a1epg/releases). The [[installation|installation]] page has detailed information.
 
 # 4. Usage
 Usually the program should be run via _cron_. 
