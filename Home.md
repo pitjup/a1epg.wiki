@@ -8,10 +8,10 @@ To use the `xmltv.sock` socket, it has to be actived within the [tvheadend](http
 The behaviour of the program can be controlled using a [[configuration file|configuration file]].
 # 3. Usage
 Usually the program should be run via _cron_.
-## 3. 1Linux based on Debian
+## 3. 1. Linux based on Debian
 The following entry is automatically added to run the script at 3 a.m. and to pass the xml via a socket to the [tvheadend](https://tvheadend.org/) server
 _00 3 * * * root /usr/bin/tv_grab_at_a1 -U /home/hts/.hts/tvheadend/epggrab/xmltv.sock_
-## 3.2 Other linux operating systems
+## 3.2. Other linux operating systems
 You need to manually add a line to the crontab configuration file
 
 
