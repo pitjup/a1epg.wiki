@@ -1,5 +1,5 @@
 # 1. Debian
-In case you use a linux, which uses the Debian package manager, just download the debian [[package]|releases].
+In case you use a linux, which uses the Debian package manager, just download the debian `*.deb` package unter [releases](https://github.com/pitjup/a1epg/releases)[|releases].
 
 ## 1.1. Installation
 To install the package use the following command in a shell
