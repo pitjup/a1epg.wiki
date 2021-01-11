@@ -9,7 +9,7 @@ To push the files to the online repository use `git push https://github.com/pitj
 # Packages
 ## Debian
 #### Creating the installation package
-To create the installation use the following command `dpkg-buildpackage -us -uc`.
+To create the installation package use the following command `dpkg-buildpackage -us -uc` from within the `a1epg` directory.
 
 
 `
